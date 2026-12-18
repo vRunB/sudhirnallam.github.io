@@ -20,51 +20,11 @@ primarylinks:
    url: http://www.linkedin.com/in/sudhir-nallam
 #Any buzzword skills you want to include
 skills:
- - Deep Learning
- - Machine Learning
- - Natural language processing
- - Python
- - Java
- - Pytorch
- - AWS
- - Elasticsearch
- - Airflow
- - DevOps
- - RESTful Architecture
- - NoSQL databases
+
 
 #Work experience is required
 roles:
- - title: Data Scientist
-   start: March, 2019
-   end: Ongoing
-   employer: Roku, Los Gatos, CA
-   description: Working in Roku Voice NLU team. Exploring the data corpus using statistical and ML models to create actionable insights. Evaluating the models by defining KPI’s and conducting AB tests. Developed visulizations using Plotly and D3.
- - title: Data Scientist
-   start: Sept, 2014
-   end: Feb, 2019
-   employer: IBM, T.J. Watson Research Center, NY
-   description: Developed a predictive analytics tool to help IBM MA team in procuring new acquisitions. Contributed in feature extraction, data wrangling, optimizing hyperparameters, training ML models for acquisitions data and defining testing metrics. Deployed analytic models in production setup. Worked on analyzing the public response on IBM sponsored events by doing sentimental analysis on twitter and blogs data. Build News Articles Recommendation system for IBM MA team. 
- - title: Software Engineer
-   start: March, 2010
-   end: Sept, 2014
-   employer: IBM, T.J. Watson Research Center, NY
-   description: Work closely with client teams to identify requirements, estimate project requirements, and develop minimum viable product in agile, iterative fashion. Analytics (Data Mining) model developed in SPSS is integrated into the system through Python and Clementine Scripting. Designed and developed MAPro (Performance & Risk Optimizer), a web application with integrated with cognos reports. Developed low latency application and high availability.
- - title: Software Engineer
-   start: July, 2009
-   end: March, 2010
-   employer: Navy Federal Credit Union, Pittsburgh
-   description: Migrated lotus notes based Reversal application to web based J2EE application in websphere. Connected to mainframe programs (wrapped by Host Bridge) through web service clients using restful webservices.
- - title: Software Engineer
-   start: January, 2008
-   end: July, 2009
-   employer: FedEx Ground, Pittsburgh
-   description: Contributed in increasing the project performance (4 million requests/day) by tuning the JDBC calls, monitoring the server using JProfiler, altering the service programs (AS/400 programs). Developed service layer programs and parsers which have optimized time complexity.
- - title: Software Engineer
-   start: May, 2005
-   end: July, 2006
-   employer: Robert Bosch, India
-   description: Implemented java based production configuration tool, to decrease the production downtime. Gained substantial knowledge about the concepts, design advantages, traps and pitfalls of successful object oriented design and programming.
+ 
 
 #Education is required
 education:
